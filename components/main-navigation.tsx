@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { useState } from "react"
-import { Menu, X, Printer } from "lucide-react"
+import { Menu, X, Printer, Send, Check } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { Wordmark } from "@/components/wordmark"
 
@@ -17,6 +17,17 @@ const links = [
 export function MainNavigation() {
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
+  const [copied, setCopied] = useState(false)
+
+  async function handleShare() {
+    try {
+      await navigator.clipboard.writeText(window.location.href)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 1500)
+    } catch (error) {
+      console.error("Unable to copy link:", error)
+    }
+  }
 
   return (
     <header className="no-print sticky top-0 z-40 border-b border-border/70 bg-background/85 backdrop-blur supports-[backdrop-filter]:bg-background/70">
@@ -48,6 +59,18 @@ export function MainNavigation() {
               </Link>
             )
           })}
+          <button
+            type="button"
+            onClick={handleShare}
+            className="ml-2 inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          >
+            {copied ? (
+              <Check className="h-4 w-4" aria-hidden="true" />
+            ) : (
+              <Send className="h-4 w-4" aria-hidden="true" />
+            )}
+            {copied ? "Copied!" : "Share"}
+          </button>
           <Link
             href="/print"
             className="ml-2 inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
@@ -102,6 +125,20 @@ export function MainNavigation() {
                 </li>
               )
             })}
+            <li>
+              <button
+                type="button"
+                onClick={handleShare}
+                className="flex w-full items-center gap-2 rounded-lg px-4 py-3 text-left text-base font-medium text-foreground transition-colors hover:bg-secondary/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              >
+                {copied ? (
+                  <Check className="h-4 w-4" aria-hidden="true" />
+                ) : (
+                  <Send className="h-4 w-4" aria-hidden="true" />
+                )}
+                {copied ? "Copied!" : "Share"}
+              </button>
+            </li>
           </ul>
         </div>
       )}
