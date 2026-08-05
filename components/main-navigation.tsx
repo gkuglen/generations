@@ -11,6 +11,7 @@ const links = [
   { href: "/", label: "Overview" },
   { href: "/proposal", label: "Explore" },
   { href: "/story", label: "Guided Story" },
+  { href: "/utility-box-map", label: "Utility Box Map" },
 ]
 
 export function MainNavigation() {

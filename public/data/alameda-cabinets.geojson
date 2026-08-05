@@ -1,0 +1,1496 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2936685136002,
+          37.78924468042643
+        ]
+      },
+      "properties": {
+        "OBJECTID": 69,
+        "RD_INT": "MAIN ST & FERRY",
+        "INTERSECTION": " Main & Ferry",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Alameda Point",
+        "F600FT_School": null,
+        "F600FT_Park": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.25093394354165,
+          37.770935574742445
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "RD_INT": "CHESTNUT ST & LINCOLN AV",
+        "INTERSECTION": " Lincoln & Chestnut",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 1,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24807590538443,
+          37.76968044787095
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "RD_INT": "LINCOLN AV & WILLOW ST",
+        "INTERSECTION": " Lincoln & Willow",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 1,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24134465456278,
+          37.76901773687708
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "RD_INT": "BUENA VISTA AV & OAK ST",
+        "INTERSECTION": " Buena Vista & Oak",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24266780534398,
+          37.76714238743399
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "RD_INT": "LINCOLN AV & OAK ST",
+        "INTERSECTION": " Lincoln & Oak",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23933886423116,
+          37.76811272254043
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "RD_INT": "BUENA VISTA AV & PARK ST",
+        "INTERSECTION": " Park & Buena Vista",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24088239079394,
+          37.7667664794188
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "RD_INT": "LINCOLN AV & PARK ST & TILDEN WY",
+        "INTERSECTION": " Park & Lincoln",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23716505187522,
+          37.76667028838756
+        ]
+      },
+      "properties": {
+        "OBJECTID": 8,
+        "RD_INT": "BUENA VISTA AV & TILDEN WY",
+        "INTERSECTION": " Tilden & Buena Vista",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23618674619938,
+          37.766210086039905
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9,
+        "RD_INT": "BROADWAY & BUENA VISTA AV",
+        "INTERSECTION": " Broadway & Buena Vista",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 1,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23517713646433,
+          37.76743969153286
+        ]
+      },
+      "properties": {
+        "OBJECTID": 11,
+        "RD_INT": "BROADWAY & TILDEN WY",
+        "INTERSECTION": " Broadway & Tilden",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24347770055043,
+          37.76587830232643
+        ]
+      },
+      "properties": {
+        "OBJECTID": 13,
+        "RD_INT": "OAK ST & SANTA CLARA AV",
+        "INTERSECTION": " Santa Clara & Oak",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24429102920453,
+          37.76469585807071
+        ]
+      },
+      "properties": {
+        "OBJECTID": 14,
+        "RD_INT": "CENTRAL AV & OAK ST",
+        "INTERSECTION": " Central & Oak",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27146349427653,
+          37.76635448733208
+        ]
+      },
+      "properties": {
+        "OBJECTID": 22,
+        "RD_INT": "ACCESS ROAD & OTIS DR & WESTLINE DR",
+        "INTERSECTION": " Westline & Otis",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.25425171588226,
+          37.76094717098279
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23,
+        "RD_INT": "OTIS DR & WILLOW ST",
+        "INTERSECTION": " Otis & Willow",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.26202637293838,
+          37.76280503119238
+        ]
+      },
+      "properties": {
+        "OBJECTID": 24,
+        "RD_INT": "GRAND ST & OTIS DR",
+        "INTERSECTION": " Grand & Otis",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 1,
+        "F600FT_Park": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.25190026945792,
+          37.75953294474179
+        ]
+      },
+      "properties": {
+        "OBJECTID": 25,
+        "RD_INT": "OTIS DR & SOUTHSHORE CTR W",
+        "INTERSECTION": " Otis & South Shore",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.22604832702508,
+          37.76340257860787
+        ]
+      },
+      "properties": {
+        "OBJECTID": 27,
+        "RD_INT": "FERNSIDE & HIGH ST",
+        "INTERSECTION": " High & Fernside",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23103694682304,
+          37.75896849344058
+        ]
+      },
+      "properties": {
+        "OBJECTID": 28,
+        "RD_INT": "HIGH ST & SANTA CLARA AV",
+        "INTERSECTION": " High & Santa Clara",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23179666399201,
+          37.7581726122032
+        ]
+      },
+      "properties": {
+        "OBJECTID": 29,
+        "RD_INT": "CENTRAL AV & HIGH ST",
+        "INTERSECTION": " High & Central",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23420511308842,
+          37.75611337130823
+        ]
+      },
+      "properties": {
+        "OBJECTID": 30,
+        "RD_INT": "ENCINAL AV & HIGH ST",
+        "INTERSECTION": " High & Encinal",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 1,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23066128480949,
+          37.75403188226995
+        ]
+      },
+      "properties": {
+        "OBJECTID": 32,
+        "RD_INT": "ENCINAL AV & FERNSIDE BL",
+        "INTERSECTION": " Encinal & Fernside",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.254111400003,
+          37.77434701592241
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36,
+        "RD_INT": "BUENA VISTA AV & GRAND ST",
+        "INTERSECTION": " Grand & Buena Vista",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.255326236493,
+          37.772595977015335
+        ]
+      },
+      "properties": {
+        "OBJECTID": 37,
+        "RD_INT": "GRAND ST & LINCOLN AV",
+        "INTERSECTION": " Grand & Lincoln",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.25598965431278,
+          37.77162566134055
+        ]
+      },
+      "properties": {
+        "OBJECTID": 38,
+        "RD_INT": "GRAND ST & SANTA CLARA AV",
+        "INTERSECTION": " Grand & Santa Clara",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2568001814231,
+          37.770449194320385
+        ]
+      },
+      "properties": {
+        "OBJECTID": 39,
+        "RD_INT": "CENTRAL AV & GRAND ST",
+        "INTERSECTION": " Grand & Central",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.26315606275432,
+          37.77488411310313
+        ]
+      },
+      "properties": {
+        "OBJECTID": 41,
+        "RD_INT": "LINCOLN AV & SHERMAN ST",
+        "INTERSECTION": " Sherman & Lincoln",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.26296168975112,
+          37.776974048622435
+        ]
+      },
+      "properties": {
+        "OBJECTID": 42,
+        "RD_INT": "BUENA VISTA AV & SHERMAN ST",
+        "INTERSECTION": " Sherman & Buena Vista",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27072085021456,
+          37.7808190502261
+        ]
+      },
+      "properties": {
+        "OBJECTID": 43,
+        "RD_INT": "CHALLENGER DR & ATLANTIC AV",
+        "INTERSECTION": " Atlantic & Challenger",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27505116347218,
+          37.7823552320475
+        ]
+      },
+      "properties": {
+        "OBJECTID": 44,
+        "RD_INT": "CONSTITUTION WY & MARINA VILLAGE PW",
+        "INTERSECTION": " Constitution & Marina Village",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.28048563348732,
+          37.78986484223657
+        ]
+      },
+      "properties": {
+        "OBJECTID": 45,
+        "RD_INT": "5TH ST & MITCHELL AV",
+        "INTERSECTION": "NA",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2783944726384,
+          37.78870667708488
+        ]
+      },
+      "properties": {
+        "OBJECTID": 46,
+        "RD_INT": "MARINER SQUARE LP & MITCHELL AV",
+        "INTERSECTION": "NA",
+        "CABINET_CONDITION": "",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27614940684309,
+          37.78434353435213
+        ]
+      },
+      "properties": {
+        "OBJECTID": 48,
+        "RD_INT": "MARINER SQUARE DR & CONSTITUTION WY",
+        "INTERSECTION": " Constitution & Mariner Square Dr",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27689351069218,
+          37.78325017949824
+        ]
+      },
+      "properties": {
+        "OBJECTID": 49,
+        "RD_INT": "WEBSTER ST & WILLIE STARGELL AV",
+        "INTERSECTION": "NA",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27209614787817,
+          37.782468799220524
+        ]
+      },
+      "properties": {
+        "OBJECTID": 50,
+        "RD_INT": "CHALLENGER DR & MARINA VILLAGE PW",
+        "INTERSECTION": " Marina Village & Challenger",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27505293035202,
+          37.77992134934468
+        ]
+      },
+      "properties": {
+        "OBJECTID": 51,
+        "RD_INT": "ATLANTIC AV & CONSTITUTION WY",
+        "INTERSECTION": " Constitution & Atlantic",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27633868050454,
+          37.779847178154405
+        ]
+      },
+      "properties": {
+        "OBJECTID": 52,
+        "RD_INT": "ATLANTIC AV & RALPH APPEZZATO MEMORIAL PW & WEBST*",
+        "INTERSECTION": " Webster & Atlantic",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2768132525038,
+          37.77717262992518
+        ]
+      },
+      "properties": {
+        "OBJECTID": 53,
+        "RD_INT": "BUENA VISTA AV & WEBSTER ST",
+        "INTERSECTION": " Webster & Buena Vista",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27688319423102,
+          37.776318214713086
+        ]
+      },
+      "properties": {
+        "OBJECTID": 54,
+        "RD_INT": "PACIFIC AV & WEBSTER ST",
+        "INTERSECTION": "NA",
+        "CABINET_CONDITION": "",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27651271254315,
+          37.77509158122997
+        ]
+      },
+      "properties": {
+        "OBJECTID": 55,
+        "RD_INT": "LINCOLN AV & WEBSTER ST",
+        "INTERSECTION": " Webster & Lincoln",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27323176082423,
+          37.775275806445904
+        ]
+      },
+      "properties": {
+        "OBJECTID": 56,
+        "RD_INT": "8TH ST & CONSTITUTION WY & LINCOLN AV",
+        "INTERSECTION": " Lincoln & Constitution & Eighth",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27252580209786,
+          37.77314831667951
+        ]
+      },
+      "properties": {
+        "OBJECTID": 57,
+        "RD_INT": "8TH ST & SANTA CLARA AV",
+        "INTERSECTION": " Santa Clara & Eighth",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.28240875437598,
+          37.77555528593161
+        ]
+      },
+      "properties": {
+        "OBJECTID": 58,
+        "RD_INT": "MARSHALL WY & 5TH ST & LINCOLN AV",
+        "INTERSECTION": " Lincoln & Fifth",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 1,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2806926935238,
+          37.77989625065567
+        ]
+      },
+      "properties": {
+        "OBJECTID": 60,
+        "RD_INT": "CAMPUS DR & RALPH APPEZZATO MEMORIAL PW",
+        "INTERSECTION": " Atlantic & W-Campus",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.28198213403873,
+          37.77995568161926
+        ]
+      },
+      "properties": {
+        "OBJECTID": 61,
+        "RD_INT": "5TH ST & RALPH APPEZZATO MEMORIAL PW",
+        "INTERSECTION": " Atlantic & Fifth",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27854112592814,
+          37.78460254740096
+        ]
+      },
+      "properties": {
+        "OBJECTID": 62,
+        "RD_INT": "MARINER SQUARE LP & WILLIE STARGELL AV",
+        "INTERSECTION": " Stargell & Mariner Square Lp",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.28180299420579,
+          37.78500520212484
+        ]
+      },
+      "properties": {
+        "OBJECTID": 63,
+        "RD_INT": "5TH ST & WILLIE STARGELL AV",
+        "INTERSECTION": "NA",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.28430927236931,
+          37.78007218712967
+        ]
+      },
+      "properties": {
+        "OBJECTID": 64,
+        "RD_INT": "CORAL SEA ST & POGGI ST & RALPH APPEZZATO MEMORIA*",
+        "INTERSECTION": " Atlantic & Poggie",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.28768483127884,
+          37.78002983414544
+        ]
+      },
+      "properties": {
+        "OBJECTID": 65,
+        "RD_INT": "3RD ST & MOSLEY AV & RALPH APPEZZATO MEMORIAL PW",
+        "INTERSECTION": " Atlantic & Third",
+        "CABINET_CONDITION": "Poor",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 1,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.29113232201055,
+          37.78009228446141
+        ]
+      },
+      "properties": {
+        "OBJECTID": 66,
+        "RD_INT": "MAIN ST & R. APPEZZATO MEM PW & W ATLANTIC AV",
+        "INTERSECTION": " Atlantic & Main",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.29153361537156,
+          37.784684261819685
+        ]
+      },
+      "properties": {
+        "OBJECTID": 67,
+        "RD_INT": "MAIN ST & WILLIE STARGELL AVE",
+        "INTERSECTION": " W-Midway & Main",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Alameda Point",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.29142778939482,
+          37.78672298981784
+        ]
+      },
+      "properties": {
+        "OBJECTID": 68,
+        "RD_INT": "MAIN ST & SINGLETON AV",
+        "INTERSECTION": " Main & Singleton",
+        "CABINET_CONDITION": "Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.27461761660064,
+          37.777104978813526
+        ]
+      },
+      "properties": {
+        "OBJECTID": 70,
+        "RD_INT": "BUENA VISTA AV & CONSTITUTION WY",
+        "INTERSECTION": " Constitution & Buena Vista",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2880796638104,
+          37.77628903222121
+        ]
+      },
+      "properties": {
+        "OBJECTID": 71,
+        "RD_INT": "3RD ST & PACIFIC AV",
+        "INTERSECTION": " Pacific & Third",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2769890687723,
+          37.77338910061117
+        ]
+      },
+      "properties": {
+        "OBJECTID": 73,
+        "RD_INT": "SANTA CLARA AV & WEBSTER ST",
+        "INTERSECTION": " Webster & Santa Clara",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23792301884808,
+          37.74308196053605
+        ]
+      },
+      "properties": {
+        "OBJECTID": 77,
+        "RD_INT": "BRIDGEWAY RD & ISLAND DR",
+        "INTERSECTION": " Robert Davis & Island Drive",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Bay Farm Island",
+        "F600FT_School": 1,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23935719561865,
+          37.74373986872229
+        ]
+      },
+      "properties": {
+        "OBJECTID": 78,
+        "RD_INT": "PACKET LANDING RD & ROBERT DAVEY JR DR",
+        "INTERSECTION": " Packet Landing & Robert Davey",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Bay Farm Island",
+        "F600FT_School": 1,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2294278130198,
+          37.72902759065021
+        ]
+      },
+      "properties": {
+        "OBJECTID": 79,
+        "RD_INT": "HARBOR BAY PW & MAITLAND DR",
+        "INTERSECTION": " Harbor Bay & Maitland",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Bay Farm Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.22970777147836,
+          37.72761292015717
+        ]
+      },
+      "properties": {
+        "OBJECTID": 80,
+        "RD_INT": "HARBOR BAY PW & RON COWAN PW",
+        "INTERSECTION": " Harbor Bay & Ron Cowan Pkwy",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Bay Farm Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24341085118472,
+          37.76336085624234
+        ]
+      },
+      "properties": {
+        "OBJECTID": 82,
+        "RD_INT": "ALAMEDA AV & PARK ST",
+        "INTERSECTION": " Park & Alameda",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23746992183405,
+          37.77074083492664
+        ]
+      },
+      "properties": {
+        "OBJECTID": 83,
+        "RD_INT": "BLANDING AV & PARK ST",
+        "INTERSECTION": " Park & Blanding",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2392502629841,
+          37.76254018042727
+        ]
+      },
+      "properties": {
+        "OBJECTID": 84,
+        "RD_INT": "BROADWAY & CENTRAL AV",
+        "INTERSECTION": " Broadway & Central",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23848271412702,
+          37.76344499997129
+        ]
+      },
+      "properties": {
+        "OBJECTID": 85,
+        "RD_INT": "BROADWAY & SANTA CLARA AV",
+        "INTERSECTION": " Broadway & Santa Clara",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23835770068072,
+          37.76977422721604
+        ]
+      },
+      "properties": {
+        "OBJECTID": 86,
+        "RD_INT": "CLEMENT AV & PARK ST",
+        "INTERSECTION": " Park & Clement",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24854474829996,
+          37.75775368531241
+        ]
+      },
+      "properties": {
+        "OBJECTID": 88,
+        "RD_INT": "OTIS DR & PARK ST",
+        "INTERSECTION": " Park & Otis",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24543678851741,
+          37.76087334209905
+        ]
+      },
+      "properties": {
+        "OBJECTID": 89,
+        "RD_INT": "PARK ST & SAN JOSE AV",
+        "INTERSECTION": " Park & San Jose",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24264434049154,
+          37.76428309262103
+        ]
+      },
+      "properties": {
+        "OBJECTID": 90,
+        "RD_INT": "CENTRAL AV & PARK ST",
+        "INTERSECTION": " Park & Central",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.24179198030647,
+          37.765207004945644
+        ]
+      },
+      "properties": {
+        "OBJECTID": 91,
+        "RD_INT": "PARK ST & SANTA CLARA AV",
+        "INTERSECTION": " Park & Santa Clara",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.28159914128618,
+          37.78722167915732
+        ]
+      },
+      "properties": {
+        "OBJECTID": 92,
+        "RD_INT": "5TH & SINGLETON",
+        "INTERSECTION": "5th & Singleton",
+        "CABINET_CONDITION": "Very Good",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23443212690512,
+          37.72603101060197
+        ]
+      },
+      "properties": {
+        "OBJECTID": 93,
+        "RD_INT": "HARBOR BAY PW & ROAD B",
+        "INTERSECTION": "Harbor Bay & Road B",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.23959712894069,
+          37.72551262079779
+        ]
+      },
+      "properties": {
+        "OBJECTID": 94,
+        "RD_INT": "HARBOR BAY PW & N LOOP Penumbra",
+        "INTERSECTION": "Harbor Bay & Loop Rd",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2628718606736,
+          37.77861127285079
+        ]
+      },
+      "properties": {
+        "OBJECTID": 96,
+        "RD_INT": "ATLANTIC AV & CLEMENT AV & SHERMAN ST",
+        "INTERSECTION": "ATLANTIC AV & CLEMENT AV & SHERMAN ST",
+        "CABINET_CONDITION": "Excellent",
+        "OWNER": "Alameda",
+        "MAINTAINED_BY": "Alameda",
+        "GEN_LOCATION": "Main Island",
+        "F600FT_School": 0,
+        "F600FT_Park": 0
+      }
+    }
+  ]
+}
